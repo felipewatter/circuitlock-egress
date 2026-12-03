@@ -2,7 +2,7 @@
 
 **Defesa de saída HTTP(S) para aplicações Python sujeitas a URLs externas não confiáveis.** O CircuitLock é uma biblioteca e CLI sem dependências externas de runtime, orientada a reduzir riscos de **SSRF (Server-Side Request Forgery)**, DNS rebinding, redirecionamentos não validados e consumo excessivo de recursos.
 
-> **Versão 0.1.0 — experimental / não auditada independentemente.** Não constitui firewall, prevenção absoluta de SSRF ou solução de segurança de rede para protocolos diferentes de HTTP(S). **Não habilite redes privadas em produção sem um modelo de autorização específico.**
+> **Experimental / não auditado independentemente.** Consulte a [release atual](https://github.com/felipewatter/circuitlock-egress/releases/latest) para o número da versão. Não constitui firewall, prevenção absoluta de SSRF ou solução de segurança de rede para protocolos diferentes de HTTP(S). **Não habilite redes privadas em produção sem um modelo de autorização específico.**
 
 ## Por que é diferente dos outros projetos
 
