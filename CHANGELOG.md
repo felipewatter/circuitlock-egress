@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.2] - 2026-12-03
+
+- Align README and package metadata with the public release; no runtime changes.
+
 ## [0.1.0] — 2026-10-31
 
 - Primeira versão pública da biblioteca/CLI CircuitLock de controle de saída HTTP(S).
